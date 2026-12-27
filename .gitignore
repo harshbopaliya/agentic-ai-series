@@ -1,0 +1,27 @@
+# secrets: copy .env.example to .env locally
+.env
+.env.*
+!.env.example
+# dependencies and environments
+node_modules/
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# runtime state
+checkpoints.db*
+.adk/
+chroma_db/
+*.log
+.claude/settings.local.json
+# OS
+.DS_Store
+Thumbs.db
+# secrets from Google sign-in
+credentials.json
+token.json
+# eval output
+evals/runs/
+.pytest_cache/
